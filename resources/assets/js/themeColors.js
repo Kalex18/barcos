@@ -1,4 +1,5 @@
-import {circle, sales} from './index1'
+/* import {circle, sales} from './index1' */
+
 
 // modified code start
 let lightPrimaryColor  = document.querySelector('#colorID')

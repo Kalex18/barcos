@@ -17,7 +17,7 @@
     @yield('body')
 
         <!-- Switcher-->
-        @include('layouts.components.custom-switcher')
+       {{--  @include('layouts.components.custom-switcher') --}}
         <!-- Switcher-->
 
             <!-- GLOBAL-LOADER -->

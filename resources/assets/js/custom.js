@@ -1,6 +1,17 @@
 (function ($) {
     "use strict";
 
+
+  if (localStorage.getItem('darkMode')) {
+        $('body')
+            .addClass('dark-mode')
+            .removeClass('light-mode bg-img1 bg-img2 bg-img3 bg-img4');
+    } else if (localStorage.getItem('lightMode')) {
+        $('body')
+            .addClass('light-mode')
+            .removeClass('dark-mode bg-img1 bg-img2 bg-img3 bg-img4');
+    }
+
     // PAGE LOADING
     $(window).on("load", function (e) {
         $("#global-loader").fadeOut("slow");
@@ -212,6 +223,9 @@
             if (log) alert(log);
         }
     });
+
+
+
 
 
     // SWITCHER-TOGGLE

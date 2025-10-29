@@ -210,7 +210,6 @@ function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" =
       $('body').removeClass('bg-img3');
       $('body').removeClass('bg-img4');
       $('body').addClass('light-mode');
-      alert(1);
       localStorage.setItem('lightMode', true);
       localStorage.removeItem('darkMode');
     } else {
