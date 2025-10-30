@@ -1,23 +1,14 @@
-@extends('layouts.app')
-
-@section('styles')
-@endsection
-
-@section('body')
-
-    <body class="ltr login-img">
-    @endsection
-
+<div>
     @section('content')
         <!-- PAGE -->
         <div class="page">
             <div>
-                <!-- CONTAINER OPEN -->
+                {{--      <!-- CONTAINER OPEN -->
                 <div class="col col-login mx-auto text-center">
                     <a href="{{ url('index') }}" class="text-center">
                         <img src="{{ asset('assets/images/brand/logo.png') }}" class="header-brand-img" alt="">
                     </a>
-                </div>
+                </div> --}}
                 <div class="container-login100">
                     <div class="wrap-login100 p-0">
                         <div class="card-body">
@@ -27,7 +18,8 @@
                                     Inicio de sesion
                                 </span>
                                 <div class="wrap-input100 validate-input" data-bs-validate = "El usuario es requerido">
-                                    <input class="input100" type="text" wire:model="form.user" placeholder="Usuario" required>
+                                    <input class="input100" type="text" wire:model="form.user" placeholder="Usuario"
+                                        required>
                                     <span class="focus-input100"></span>
                                     <span class="symbol-input100">
                                         <i class="zmdi zmdi-email" aria-hidden="true"></i>
@@ -41,10 +33,9 @@
                                         <i class="zmdi zmdi-lock" aria-hidden="true"></i>
                                     </span>
                                 </div>
-                                {{--        <div class="text-end pt-1">
-                                    <p class="mb-0"><a href="{{ url('forgot-password') }}"
-                                            class="text-primary ms-1">Forgot Password?</a></p>
-                                </div> --}}
+                                @error('user')
+                                    <span class="text-red-600 text-sm">{{ $message }}</span>
+                                @enderror
                                 <div class="container-login100-form-btn">
                                     <button class="login100-form-btn btn-primary">
                                         Ingresar
@@ -56,6 +47,14 @@
                                             class="text-primary ms-1">Create an Account</a></p>
                                 </div> --}}
                             </form>
+                        </div>
+
+                        <div>
+                            <h1 class="text-xl font-bold text-center mb-4">Livewire Test</h1>
+
+                            <button wire:click="increment">
+                                Incrementar ({{ $count }})
+                            </button>
                         </div>
                         {{--  <div class="card-footer">
                             <div class="d-flex justify-content-center my-3">
@@ -75,8 +74,5 @@
                 <!-- CONTAINER CLOSED -->
             </div>
         </div>
-        <!-- End PAGE -->
     @endsection
-
-    @section('scripts')
-    @endsection
+</div>

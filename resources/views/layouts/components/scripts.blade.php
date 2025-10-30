@@ -21,5 +21,5 @@
         @yield('scripts')
 
 
-
-        @vite(['resources/assets/js/themeColors.js', 'resources/assets/js/custom.js'])
+        @livewireScriptConfig
+        @vite(['resources/assets/js/themeColors.js', 'resources/assets/js/custom.js', 'resources/js/app.js'])

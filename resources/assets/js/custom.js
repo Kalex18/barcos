@@ -2,7 +2,7 @@
     "use strict";
 
 
-  if (localStorage.getItem('darkMode')) {
+    if (localStorage.getItem('darkMode')) {
         $('body')
             .addClass('dark-mode')
             .removeClass('light-mode bg-img1 bg-img2 bg-img3 bg-img4');
@@ -239,8 +239,8 @@
             $('body').removeClass('bg-img4');
             $('body').addClass('light-mode');
 
-			localStorage.setItem('lightMode', true);
-			localStorage.removeItem('darkMode');
+            localStorage.setItem('lightMode', true);
+            localStorage.removeItem('darkMode');
         }
         else {
             $('body').addClass('dark-mode');
@@ -251,201 +251,201 @@
             $('body').removeClass('bg-img4');
 
             localStorage.setItem('darkMode', true);
-			localStorage.removeItem('lightMode');
+            localStorage.removeItem('lightMode');
         }
     });
 
-//######## SWITCHER STYLES ######## //
+    //######## SWITCHER STYLES ######## //
 
-// -------- Sidemenu layout Styles -------- //
+    // -------- Sidemenu layout Styles -------- //
 
     // ICON OVERLAY SIDEMENU START
-        // $('body').addClass('icon-overlay');
-        // $('body').addClass('sidenav-toggled');
-        // if((document.querySelector('body').classList.contains('login-img')) ){
-        //     return;
-        // }
-        // else if((document.querySelector('body').classList.contains('error-bg'))){
-        //     return;
-        // }
-        // else{
-        //     hovermenu();
-        // }
+    // $('body').addClass('icon-overlay');
+    // $('body').addClass('sidenav-toggled');
+    // if((document.querySelector('body').classList.contains('login-img')) ){
+    //     return;
+    // }
+    // else if((document.querySelector('body').classList.contains('error-bg'))){
+    //     return;
+    // }
+    // else{
+    //     hovermenu();
+    // }
     // ICON OVERLAY SIDEMENU END
 
     // ICONTEXT SIDEMENU START
-        // $('body').addClass('icontext-menu');
-        // $('body').addClass('sidenav-toggled');
-        // if((document.querySelector('body').classList.contains('login-img')) ){
-        //     return;
-        // }
-        // else if((document.querySelector('body').classList.contains('error-bg'))){
-        //     return;
-        // }
-        // else{
-        //     icontext();
-        // }
+    // $('body').addClass('icontext-menu');
+    // $('body').addClass('sidenav-toggled');
+    // if((document.querySelector('body').classList.contains('login-img')) ){
+    //     return;
+    // }
+    // else if((document.querySelector('body').classList.contains('error-bg'))){
+    //     return;
+    // }
+    // else{
+    //     icontext();
+    // }
     // ICONTEXT SIDEMENU END
 
     // CLOSED SIDEMENU START
-        // $('body').addClass('closed-leftmenu');
-        // $('body').addClass('sidenav-toggled');
+    // $('body').addClass('closed-leftmenu');
+    // $('body').addClass('sidenav-toggled');
     // CLOSED SIDEMENU END
 
     // HOVER SUBMENU START
-        // $('body').addClass('hover-submenu');
-        // $('body').addClass('sidenav-toggled');
-        // if((document.querySelector('body').classList.contains('login-img')) ){
-        //     return;
-        // }
-        // else if((document.querySelector('body').classList.contains('error-bg'))){
-        //     return;
-        // }
-        // else{
-        //     hovermenu();
-        // }
+    // $('body').addClass('hover-submenu');
+    // $('body').addClass('sidenav-toggled');
+    // if((document.querySelector('body').classList.contains('login-img')) ){
+    //     return;
+    // }
+    // else if((document.querySelector('body').classList.contains('error-bg'))){
+    //     return;
+    // }
+    // else{
+    //     hovermenu();
+    // }
     // HOVER SUBMENU END
 
     // HOVER SUBMENU STYLE-1 START
-        // $('body').addClass('hover-submenu1');
-        // $('body').addClass('sidenav-toggled');
-        // if((document.querySelector('body').classList.contains('login-img')) ){
-        //     return;
-        // }
-        // else if((document.querySelector('body').classList.contains('error-bg'))){
-        //     return;
-        // }
-        // else{
-        //     hovermenu();
-        // }
+    // $('body').addClass('hover-submenu1');
+    // $('body').addClass('sidenav-toggled');
+    // if((document.querySelector('body').classList.contains('login-img')) ){
+    //     return;
+    // }
+    // else if((document.querySelector('body').classList.contains('error-bg'))){
+    //     return;
+    // }
+    // else{
+    //     hovermenu();
+    // }
     // HOVER SUBMENU STYLE-1 END
 
-// ----- ! Sidemenu layout Styles ------- //
+    // ----- ! Sidemenu layout Styles ------- //
 
 
-// HEADER POSITION STYLES START
+    // HEADER POSITION STYLES START
     // $('body').addClass('scrollable-layout');
-// HEADER POSITION STYLES END
+    // HEADER POSITION STYLES END
 
-// ----- Layout Styles ------- //
+    // ----- Layout Styles ------- //
 
     // BOXED LAYOUT START
-        // $('body').addClass('layout-boxed');
+    // $('body').addClass('layout-boxed');
     // BOXED LAYOUT END
 
-// ----- ! Layout Styles ------- //
+    // ----- ! Layout Styles ------- //
 
 
-// ----- Header Styles ------- //
+    // ----- Header Styles ------- //
 
     // LIGHT HEADER START
-        // $('body').addClass('header-light');
+    // $('body').addClass('header-light');
     // LIGHT HEADER END
 
     // COLOR HEADER START
-        // $('body').addClass('color-header');
+    // $('body').addClass('color-header');
     // COLOR HEADER END
 
     // DARK HEADER START
-        // $('body').addClass('dark-header');
+    // $('body').addClass('dark-header');
     // DARK HEADER END
 
     // GRADIENT HEADER START
-        // $('body').addClass('gradient-header');
+    // $('body').addClass('gradient-header');
     // GRADIENT HEADER END
 
-// ----- ! Header Styles ------- //
+    // ----- ! Header Styles ------- //
 
-// ----- Menu Styles ------- //
+    // ----- Menu Styles ------- //
 
     // LIGHT LEFTMENU START
-        // $('body').addClass('light-menu');
+    // $('body').addClass('light-menu');
     // LIGHT LEFTMENU END
 
     // COLOR LEFTMENU START
-        // $('body').addClass('color-menu');
+    // $('body').addClass('color-menu');
     // COLOR LEFTMENU END
 
     // DARK LEFTMENU START
-        // $('body').addClass('dark-menu');
+    // $('body').addClass('dark-menu');
     // DARK LEFTMENU END
 
     // GRADIENT LEFTMENU START
-        // $('body').addClass('gradient-menu');
+    // $('body').addClass('gradient-menu');
     // GRADIENT LEFTMENU END
 
-// ----- ! Menu Styles ------- //
+    // ----- ! Menu Styles ------- //
 
 
-// ----- Dark Theme Style ------- //
+    // ----- Dark Theme Style ------- //
 
     // DARK THEME START
-        // $('body').addClass('dark-mode');
+    // $('body').addClass('dark-mode');
     // DARK THEME END
 
-// ----- ! Dark Theme Styles ------- //
+    // ----- ! Dark Theme Styles ------- //
 
-// ----- Background Image Styles ------- //
+    // ----- Background Image Styles ------- //
 
     // Bg-Image1 Style Start
-        // $('body').addClass('bg-img1');
-        // $('body').addClass('dark-mode');
+    // $('body').addClass('bg-img1');
+    // $('body').addClass('dark-mode');
     // ! Bg-Image1 Style End
 
     // Bg-Image2 Style Start
-        // $('body').addClass('bg-img2');
-        // $('body').addClass('dark-mode');
+    // $('body').addClass('bg-img2');
+    // $('body').addClass('dark-mode');
     // ! Bg-Image1 Style End
 
     // Bg-Image3 Style Start
-        // $('body').addClass('bg-img3');
-        // $('body').addClass('dark-mode');
+    // $('body').addClass('bg-img3');
+    // $('body').addClass('dark-mode');
     // ! Bg-Image2 Style End
 
     // Bg-Image4 Style Start
-        // $('body').addClass('bg-img4');
-        // $('body').addClass('dark-mode');
+    // $('body').addClass('bg-img4');
+    // $('body').addClass('dark-mode');
     // ! Bg-Image4 Style End
 
-// ----- ! Background Image Styles ------- //
+    // ----- ! Background Image Styles ------- //
 
-// ----- RTL Style ------- //
+    // ----- RTL Style ------- //
 
-// $('body').addClass('rtl');
+    // $('body').addClass('rtl');
 
 
-let bodyRtl = $('body').hasClass('rtl');
-if (bodyRtl) {
-    $('body').addClass('rtl');
+    let bodyRtl = $('body').hasClass('rtl');
+    if (bodyRtl) {
+        $('body').addClass('rtl');
 
-    $('#slide-left').removeClass('d-none');
-    $('#slide-right').removeClass('d-none');
-    $("html[lang=en]").attr("dir", "rtl");
-    $('body').removeClass('ltr');
-    $("head link#style").attr("href", $(this));
-    (document.getElementById("style").setAttribute("href", "http://127.0.0.1:8000/assets/plugins/bootstrap/css/bootstrap.rtl.min.css"));
-    var carousel = $('.owl-carousel');
-    $.each(carousel, function (index, element) {
-        // element == this
-        var carouselData = $(element).data('owl.carousel');
-        carouselData.settings.rtl = true; //don't know if both are necessary
-        carouselData.options.rtl = true;
-        $(element).trigger('refresh.owl.carousel');
-    });
+        $('#slide-left').removeClass('d-none');
+        $('#slide-right').removeClass('d-none');
+        $("html[lang=en]").attr("dir", "rtl");
+        $('body').removeClass('ltr');
+        $("head link#style").attr("href", $(this));
+        (document.getElementById("style").setAttribute("href", "http://127.0.0.1:8000/assets/plugins/bootstrap/css/bootstrap.rtl.min.css"));
+        var carousel = $('.owl-carousel');
+        $.each(carousel, function (index, element) {
+            // element == this
+            var carouselData = $(element).data('owl.carousel');
+            carouselData.settings.rtl = true; //don't know if both are necessary
+            carouselData.options.rtl = true;
+            $(element).trigger('refresh.owl.carousel');
+        });
 
-    if (!document.querySelector('body').classList.contains('login-img') && !document.querySelector('body').classList.contains('error-bg')) {
-        checkHoriMenu();
+        if (!document.querySelector('body').classList.contains('login-img') && !document.querySelector('body').classList.contains('error-bg')) {
+            checkHoriMenu();
+        }
     }
-}
 
 
-// ! ----- RTL Style ------- //
+    // ! ----- RTL Style ------- //
 
-// ----- Horizontal Style ------- //
+    // ----- Horizontal Style ------- //
 
-// $('body').addClass('horizontal');
+    // $('body').addClass('horizontal');
 
-let bodyhorizontal = $('body').hasClass('horizontal');
+    let bodyhorizontal = $('body').hasClass('horizontal');
     if (bodyhorizontal) {
         $('body').addClass('horizontal');
         $(".main-content").addClass("hor-content");
@@ -495,12 +495,12 @@ let bodyhorizontal = $('body').hasClass('horizontal');
         }
     }
 
-// ----- Horizontal Style ------- //
+    // ----- Horizontal Style ------- //
 
-// ----- Horizontal Hover Style ------- //
-// $('body').addClass('horizontal-hover');
+    // ----- Horizontal Hover Style ------- //
+    // $('body').addClass('horizontal-hover');
 
-let bodyhorizontal1 = $('body').hasClass('horizontal-hover');
+    let bodyhorizontal1 = $('body').hasClass('horizontal-hover');
     if (bodyhorizontal1) {
         $('body').addClass('horizontal-hover');
         $('body').addClass('horizontal');
@@ -532,23 +532,23 @@ let bodyhorizontal1 = $('body').hasClass('horizontal-hover');
             checkHoriMenu();
             responsive();
         }
-        if( window.innerWidth >= 992 ) {
+        if (window.innerWidth >= 992) {
             let li = document.querySelectorAll('.side-menu li')
-        li.forEach((e, i) => {
-            e.classList.remove('is-expanded')
-        })
-        var animationSpeed = 300;
-        // first level
-        var parent = $("[data-bs-toggle='sub-slide']").parents('ul');
-        var ul = parent.find('ul:visible').slideUp(animationSpeed);
-        ul.removeClass('open');
-        var parent1 = $("[data-bs-toggle='sub-slide2']").parents('ul');
-        var ul1 = parent1.find('ul:visible').slideUp(animationSpeed);
-        ul1.removeClass('open');
+            li.forEach((e, i) => {
+                e.classList.remove('is-expanded')
+            })
+            var animationSpeed = 300;
+            // first level
+            var parent = $("[data-bs-toggle='sub-slide']").parents('ul');
+            var ul = parent.find('ul:visible').slideUp(animationSpeed);
+            ul.removeClass('open');
+            var parent1 = $("[data-bs-toggle='sub-slide2']").parents('ul');
+            var ul1 = parent1.find('ul:visible').slideUp(animationSpeed);
+            ul1.removeClass('open');
         }
     }
 
-// ----- Horizontal Hover Style ------- //
+    // ----- Horizontal Hover Style ------- //
 
 
 

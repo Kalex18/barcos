@@ -67,6 +67,7 @@ export default defineConfig({
 
                 // CSS
                 'resources/assets/css/animated.css',
+                'resources/js/app.js'
        
             ],
             refresh: true, // HMR en Blade

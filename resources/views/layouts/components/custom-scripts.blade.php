@@ -6,7 +6,6 @@
         <script src="{{asset('assets/plugins/bootstrap/js/bootstrap.min.js')}}"></script>
 
         <!-- Perfect SCROLLBAR JS-->
-        <script src="{{asset('assets/plugins/p-scroll/perfect-scrollbar.js')}}"></script>
 
         <!-- STICKY JS -->
         <script src="{{asset('assets/js/sticky.js')}}"></script>
@@ -21,3 +20,6 @@
 
         <!-- SWITCHER JS -->
         <script src="{{asset('assets/switcher/js/switcher.js')}}"></script>
+
+        @livewireScriptConfig
+        @vite(['resources/assets/js/themeColors.js', 'resources/js/app.js'])
