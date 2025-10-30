@@ -1,5 +1,5 @@
 <div>
-    @section('content')
+    
         <!-- PAGE -->
         <div class="page">
             <div>
@@ -18,7 +18,7 @@
                                     Inicio de sesion
                                 </span>
                                 <div class="wrap-input100 validate-input" data-bs-validate = "El usuario es requerido">
-                                    <input class="input100" type="text" wire:model="form.user" placeholder="Usuario"
+                                    <input class="input100" type="text" wire:model="form.identification" placeholder="Usuario"
                                         required>
                                     <span class="focus-input100"></span>
                                     <span class="symbol-input100">
@@ -49,13 +49,6 @@
                             </form>
                         </div>
 
-                        <div>
-                            <h1 class="text-xl font-bold text-center mb-4">Livewire Test</h1>
-
-                            <button wire:click="increment">
-                                Incrementar ({{ $count }})
-                            </button>
-                        </div>
                         {{--  <div class="card-footer">
                             <div class="d-flex justify-content-center my-3">
                                 <a href="javascript:void(0)" class="social-login  text-center me-4">
@@ -74,5 +67,5 @@
                 <!-- CONTAINER CLOSED -->
             </div>
         </div>
-    @endsection
+  
 </div>

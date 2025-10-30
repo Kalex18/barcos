@@ -36,5 +36,5 @@
 
     </body>
     @livewireStyles
-    @livewireScripts
+      @livewireScriptConfig
 </html>

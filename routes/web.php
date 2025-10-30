@@ -1,5 +1,6 @@
 <?php
 use App\Http\Controllers\companyController;
+use App\Http\Controllers\loginController;
 use App\Http\Controllers\userController;
 use App\Http\Livewire\About;
 use App\Http\Livewire\Accordion;
@@ -145,8 +146,15 @@ Route::get('/', function () {
 });
 
 
+
+
+Route::get('login', [loginController::class, 'index']);
+
 route::resource('users', userController::class);
 route::resource('companies', companyController::class);
+
+
+
 
 Route::get('about', About::class);
 Route::get('accordion', Accordion::class);
@@ -218,7 +226,6 @@ Route::get('invoice-timelog', InvoiceTimelog::class);
 Route::get('landing', Landing::class);
 Route::get('loaders', Loaders::class);
 Route::get('lockscreen', Lockscreen::class);
-Route::get('login', Login::class);
 Route::get('mail-compose', MailCompose::class);
 Route::get('mail-inbox', MailInbox::class);
 Route::get('mail-read', MailRead::class);

@@ -17,18 +17,18 @@ class Login extends Component
 
     public $form = [
         'password' => null,
-        'user' => null
+        'identification' => null
     ];
 
 
-      public function increment()
+    public function increment()
     {
         $this->count++;
     }
 
 
 
-    public $count=0;
+    public $count = 0;
     public function render()
     {
 
@@ -41,25 +41,21 @@ class Login extends Component
             ]);
         }
         $users = User::all();
-        
-        return view('livewire.login')
-            ->layout('layouts.custom-app');
+
+        return view('livewire.login');
     }
 
 
     public function login()
     {
         $this->resetErrorBag();
-        $this->validate();
 
-        dd(1);
-        if (Auth::attempt(['user' => $this->form['user'], 'password' => $this->form['password']], $this->remember)) {
+        /*         dd(1); */
+
+        if (Auth::attempt(['identification' => $this->form['identification'], 'password' => $this->form['password']])) {
             session()->regenerate();
-            // redirigir a la ruta deseada
-            return redirect()->intended(route('dashboard'));
+            return redirect()->intended(url('/'));
         }
-        
-
 
         $this->addError('user', 'Credenciales incorrectas.');
 

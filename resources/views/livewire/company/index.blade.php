@@ -2,7 +2,8 @@
     <div class="col-lg-12">
         <div class="card custom-card">
             <div class="card-header border-bottom d-flex justify-content-between align-items-center">
-                {{--      <h3 class="card-title mb-0">Listado de Usuarios</h3> --}}
+                <a class="btn  btn-primary" href="{{ route('companies.create') }}">Nueva compañia</a>
+
                 <div class="d-flex align-items-center gap-2">
                     <input type="text" class="form-control form-control-sm" placeholder="Buscar..."
                         wire:model.live.debounce.500ms="search" style="width: 200px;">

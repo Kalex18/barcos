@@ -21,5 +21,5 @@
         <!-- SWITCHER JS -->
         <script src="{{asset('assets/switcher/js/switcher.js')}}"></script>
 
-        @livewireScriptConfig
+      
         @vite(['resources/assets/js/themeColors.js', 'resources/js/app.js'])

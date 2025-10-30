@@ -13,7 +13,7 @@ class Create extends Component
 {
 
     public $id, $user;
-    public $roles = [], $companies = [], $idnTypes=[];
+    public $roles = [], $companies = [], $idnTypes = [];
     public $form = [
         'full_name' => null,
         'phone' => null,
@@ -66,20 +66,19 @@ class Create extends Component
 
         $form = $this->form;
         if ($this->user) {
-            if (!$this->form['password']) {
-                $this->form['password'] = Hash::make($form['password']);
+            if ($form['password']) {
+                $form['password'] = Hash::make($form['password']);
             }
-
             $this->user->update($form);
-            $msg='Compañia actualizada correctamente';
+            $msg = 'Compañia actualizada correctamente';
 
         } else {
             //si no se define una contraseña la contraseña sera la identificacion
-            if (!$this->form['password']) {
-                $this->form['password'] = Hash::make($form['identification']);
+            if (!$form['password']) {
+                $form['password'] = Hash::make($form['identification']);
             }
             User::create($form);
-            $msg='Compañia creada correctamente';
+            $msg = 'Compañia creada correctamente';
         }
 
 
