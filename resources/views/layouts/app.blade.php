@@ -3,6 +3,7 @@
 <!-- This "app.blade.php" master page is used for all the pages content present in "views/livewire" except "custom" and "switcher" pages -->
 
 <head>
+    @livewireStyles
 
     <!-- META DATA -->
     <meta charset="UTF-8">
@@ -56,7 +57,7 @@
 
     </div>
     <!-- page -->
-
+    @livewireScriptConfig
     @include('layouts.components.scripts')
 
 </body>

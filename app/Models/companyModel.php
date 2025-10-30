@@ -7,5 +7,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class companyModel extends Model
 {
-    use HasFactory;
+    protected $table = 'company';
+
+    protected $casts = [
+        'extra_data' => 'json',
+    ];
+
+    protected $guarded = [];
 }

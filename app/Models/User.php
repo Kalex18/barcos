@@ -20,13 +20,20 @@ class User extends Authenticatable
      * @var array<int, string>
      */
 
-  protected $guarded = [];
 
-  /*   protected $fillable = [
-        'name',
-        'email',
-        'password',
-    ]; */
+
+    protected $casts = [
+        'extra_data' => 'json',
+        'email_verified_at' => 'datetime',
+
+    ];
+    protected $guarded = [];
+
+    /*   protected $fillable = [
+          'name',
+          'email',
+          'password',
+      ]; */
 
     /**
      * The attributes that should be hidden for serialization.
@@ -43,7 +50,16 @@ class User extends Authenticatable
      *
      * @var array<string, string>
      */
-    protected $casts = [
-        'email_verified_at' => 'datetime',
-    ];
+
+
+    public function company()
+    {
+        return $this->belongsTo(companyModel::class, 'company_id');
+    }
+
+    public function rol()
+    {
+        return $this->belongsTo(rolModel::class, 'rol_id');
+    }
+
 }

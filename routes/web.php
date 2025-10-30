@@ -1,4 +1,6 @@
 <?php
+use App\Http\Controllers\companyController;
+use App\Http\Controllers\userController;
 use App\Http\Livewire\About;
 use App\Http\Livewire\Accordion;
 use App\Http\Livewire\Alerts;
@@ -141,6 +143,10 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('livewire.index');
 });
+
+
+route::resource('users', userController::class);
+route::resource('companies', companyController::class);
 
 Route::get('about', About::class);
 Route::get('accordion', Accordion::class);
