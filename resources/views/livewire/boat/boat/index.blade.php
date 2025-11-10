@@ -29,9 +29,16 @@
                                         <i class="fa fa-sort-{{ $sortDirection == 'asc' ? 'up' : 'down' }}"></i>
                                     @endif
                                 </th>
-                                <th wire:click="sortBy('full_name')" style="cursor:pointer">
+
+                                <th wire:click="sortBy('number_plate')" style="cursor:pointer">
+                                    Matricula
+                                    @if ($sortField == 'number_plate')
+                                        <i class="fa fa-sort-{{ $sortDirection == 'asc' ? 'up' : 'down' }}"></i>
+                                    @endif
+                                </th>
+                                <th wire:click="sortBy('name')" style="cursor:pointer">
                                     Nombre
-                                    @if ($sortField == 'full_name')
+                                    @if ($sortField == 'name')
                                         <i class="fa fa-sort-{{ $sortDirection == 'asc' ? 'up' : 'down' }}"></i>
                                     @endif
                                 </th>
@@ -44,6 +51,8 @@
                             @forelse($datas as $data)
                                 <tr>
                                     <td>{{ $data->id }}</td>
+                                    <td>{{ $data->number_plate }}</td>
+
                                     <td>{{ $data->name }}</td>
 
                                     <td>
@@ -59,7 +68,7 @@
                                             <i class="fa fa-edit"></i>
                                         </a>
                                         <button class="btn btn-sm btn-danger"
-                                            wire:click="deleteUser({{ $user->id }})">
+                                            wire:click="deleteUser({{ $data->id }})">
                                             <i class="fa fa-trash"></i>
                                         </button>
                                     </td>

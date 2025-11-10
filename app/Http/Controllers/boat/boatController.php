@@ -14,8 +14,15 @@ class boatController extends Controller
     }
 
 
-    public function create(){
+    public function create()
+    {
         return view('controllers.boat.boat.create');
 
+    }
+
+    public function edit($id)
+    {
+        $id = decrypt($id);
+        return view('controllers.boat.boat.create', compact('id'));
     }
 }

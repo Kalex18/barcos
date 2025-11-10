@@ -26,6 +26,7 @@ class Index extends Component
             ->where('company_id', $authUser->company_id)
             ->when($this->search, function ($query) {
                 $query->where('name', 'ilike', "%{$this->search}%")
+                    ->orWhere('number_plate', 'ilike', "%{$this->search}%")
                     ->orWhere('description', 'ilike', "%{$this->search}%");
             })
             ->orderBy($this->sortField, $this->sortDirection)
