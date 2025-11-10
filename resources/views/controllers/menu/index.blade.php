@@ -19,7 +19,7 @@
         </div>
     </div>
     <!-- PAGE-HEADER END -->
-    @livewire('user.create')
+    @livewire('menu.index')
 @endsection
 
 

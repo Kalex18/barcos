@@ -6,5 +6,8 @@ use Illuminate\Http\Request;
 
 class menuController extends Controller
 {
-    //
+    public function index()
+    {
+        return view('controllers.menu.index');
+    }
 }

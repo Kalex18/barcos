@@ -1,6 +1,7 @@
 <?php
 use App\Http\Controllers\companyController;
 use App\Http\Controllers\loginController;
+use App\Http\Controllers\menuController;
 use App\Http\Controllers\userController;
 use App\Http\Livewire\About;
 use App\Http\Livewire\Accordion;
@@ -152,6 +153,8 @@ Route::get('login', [loginController::class, 'index']);
 
 route::resource('users', userController::class);
 route::resource('companies', companyController::class);
+route::resource('menus', menuController::class);
+
 
 
 
