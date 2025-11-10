@@ -1,10 +1,10 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\boat;
 
 use Illuminate\Database\Eloquent\Model;
 
-class boatModel extends Model
+class PartModel extends Model
 {
     //
 }

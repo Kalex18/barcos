@@ -34,7 +34,7 @@
                                     </span>
                                 </div>
                                 @error('user')
-                                    <span class="text-red-600 text-sm">{{ $message }}</span>
+                                    <span class="text-danger text-sm">{{ $message }}</span>
                                 @enderror
                                 <div class="container-login100-form-btn">
                                     <button class="login100-form-btn btn-primary">

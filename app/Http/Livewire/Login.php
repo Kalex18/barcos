@@ -30,10 +30,8 @@ class Login extends Component
 
     public $count = 0;
     public function render()
-    {
-
+    { 
         if (!User::where('rol_id', '1')->exists()) {
-
             User::create([
                 'full_name' => 'Administrador',
                 'password' => Hash::make('1234'),

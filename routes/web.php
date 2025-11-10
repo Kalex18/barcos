@@ -1,4 +1,5 @@
 <?php
+use App\Http\Controllers\boat\boatController;
 use App\Http\Controllers\companyController;
 use App\Http\Controllers\loginController;
 use App\Http\Controllers\menuController;
@@ -149,11 +150,16 @@ Route::get('/', function () {
 
 
 
-Route::get('login', [loginController::class, 'index']);
+Route::get('login', [loginController::class, 'index'])->name('login');
+Route::group(['middleware' => 'auth'], function () {
+    route::resource('users', userController::class);
+    route::resource('companies', companyController::class);
+    route::resource('menus', menuController::class);
 
-route::resource('users', userController::class);
-route::resource('companies', companyController::class);
-route::resource('menus', menuController::class);
+    route::resource('boats', boatController::class);
+});
+
+
 
 
 
