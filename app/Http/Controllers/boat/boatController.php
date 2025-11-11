@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\boat;
 
 use App\Http\Controllers\Controller;
+use App\Models\boat\boatModel;
 use Illuminate\Http\Request;
 
 class boatController extends Controller
@@ -24,5 +25,11 @@ class boatController extends Controller
     {
         $id = decrypt($id);
         return view('controllers.boat.boat.create', compact('id'));
+    }
+    public function show($id)
+    {
+        $id = decrypt($id);
+        $boat = boatModel::find($id);
+        return view('controllers.boat.boat.show', compact('id','boat'));
     }
 }

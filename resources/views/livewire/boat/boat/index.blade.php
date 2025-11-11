@@ -67,6 +67,11 @@
                                             href="{{ route('boats.edit', encrypt($data->id)) }}">
                                             <i class="fa fa-edit"></i>
                                         </a>
+
+                                        <a class="btn btn-sm btn-info"
+                                            href="{{ route('boats.show', encrypt($data->id)) }}">
+                                            <i class="fa fa-eye"></i>
+                                        </a>
                                         <button class="btn btn-sm btn-danger"
                                             wire:click="deleteUser({{ $data->id }})">
                                             <i class="fa fa-trash"></i>
