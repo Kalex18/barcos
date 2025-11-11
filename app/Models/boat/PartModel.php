@@ -4,7 +4,13 @@ namespace App\Models\boat;
 
 use Illuminate\Database\Eloquent\Model;
 
-class PartModel extends Model
+class partModel extends Model
 {
-    //
+    protected $table='boat_part';
+
+     protected $casts = [
+        'extra_data' => 'json',
+
+    ];
+    protected $guarded = [];
 }

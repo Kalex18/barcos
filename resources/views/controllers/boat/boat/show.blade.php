@@ -14,7 +14,7 @@
         <div class="ms-auto pageheader-btn">
             <ol class="breadcrumb">
                 <li class="breadcrumb-item"><a href="javascript:void(0);">Barcos</a></li>
-                <li class="breadcrumb-item active" aria-current="page"> {{ isset($id) ? 'Editar' : 'Crear' }} </li>
+                <li class="breadcrumb-item active" aria-current="page"> {{ isset($boat_id) ? 'Editar' : 'Crear' }} </li>
             </ol>
         </div>
     </div>
@@ -35,10 +35,11 @@
             <div class="panel-body tabs-menu-body">
                 <div class="tab-content">
                     <div class="tab-pane  " id="tab1">
-                        @livewire('boat.maintenace-record.index')
+                        @livewire('boat.maintenace-record.index', ['boat_id' => $boat->id])
                     </div>
                     <div class="tab-pane active" id="tab2">
-                        @livewire('boat.part.index')
+                       
+                        @livewire('boat.part.index', ['boat_id' => $boat->id])
                     </div>
                 </div>
             </div>
@@ -57,4 +58,14 @@
 @stop
 
 @section('scripts')
+
+    <script>
+        window.addEventListener('open-ModalPartCategory', function(event) {
+            $('#ModalPartCategory').modal('show');
+        });
+
+            window.addEventListener('open-ModalPart', function(event) {
+            $('#ModalPart').modal('show');
+        });
+    </script>
 @endsection

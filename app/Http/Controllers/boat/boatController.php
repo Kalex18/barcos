@@ -28,8 +28,8 @@ class boatController extends Controller
     }
     public function show($id)
     {
-        $id = decrypt($id);
-        $boat = boatModel::find($id);
-        return view('controllers.boat.boat.show', compact('id','boat'));
+        $boat_id = decrypt($id);
+        $boat = boatModel::find($boat_id);
+        return view('controllers.boat.boat.show', compact('boat'));
     }
 }
