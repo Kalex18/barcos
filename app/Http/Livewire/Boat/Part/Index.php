@@ -8,10 +8,10 @@ use Livewire\Component;
 class Index extends Component
 {
 
-    protected $listeners=['getCategories'];
+    protected $listeners = ['getCategories'];
     public $categories = [];
 
-    public $boat_id = null;
+    public $boat_id = null, $activeCategoryId = null;
 
 
 
@@ -25,10 +25,11 @@ class Index extends Component
         return view('livewire.boat.part.index');
     }
 
-    public function getCategories()
+    public function getCategories($activeCategoryId = null)
     {
 
 
         $this->categories = partCategoryModel::with('parts')->where('boat_id', $this->boat_id)->get();
+        $this->activeCategoryId = $activeCategoryId;
     }
 }

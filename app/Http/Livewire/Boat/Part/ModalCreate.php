@@ -53,8 +53,8 @@ class ModalCreate extends Component
         } else {
             partModel::create($form);
         }
+      $this->dispatch('getCategories', $form['category_id']);
+        $this->dispatch('close-ModalPart');
 
-
-        return $this->dispatch('getCategories');
     }
 }

@@ -4,8 +4,10 @@
 
 
             <div class="card-header border-bottom d-flex justify-content-between align-items-center">
-                <button class="btn  btn-primary" onclick="Livewire.dispatch('openModalPartCategory');">Nuevo
-                    Categoria</button>
+                <button class="btn btn-primary"
+                    onclick="Livewire.dispatch('openModalPartCategory', { boat_id: {{ $boat_id }} });">
+                    Nueva Categoría
+                </button>
 
                 {{--    <div class="d-flex align-items-center gap-2">
                     <input type="text" class="form-control form-control-sm" placeholder="Buscar..."
@@ -29,22 +31,25 @@
                                 <div class="d-flex w-100">
                                     <button class="accordion-button collapsed bg-light flex-grow-1 text-start"
                                         type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapseCat{{ $category->id }}" aria-expanded="false"
-                                        aria-controls="collapseCat{{ $category->id }}">
+                                        data-bs-target="#collapseCat{{ $category->id }}"
+                                        aria-controls="collapseCat{{ $category->id }}"
+                                        aria-expanded="{{ $activeCategoryId == $category->id ? 'true' : 'false' }}">
                                         <i class="fa fa-folder text-warning me-2"></i>
                                         <strong>{{ $category->name }}</strong>
                                     </button>
 
                                     <!-- Botón de editar categoría -->
                                     <div class=" d-flex align-items-center bg-light border-start">
-                                        <button type="submit" class="btn btn-lg px-4 py-2  fw-semibold shadow-sm">
-                                            <i class="fa fa-fw fa-edit "></i>
+                                        <button type="submit"
+                                            onclick="Livewire.dispatch('openModalPartCategory', { id:{{ $category->id }}, boat_id : {{ $boat_id }} })"
+                                            class="btn btn-lg px-4 py-2  fw-semibold shadow-sm">
+                                            <i class="fa fa-fw fa-edit"></i>
                                         </button>
                                     </div>
                                 </div>
                             </h2>
 
-                            <div id="collapseCat{{ $category->id }}" class="accordion-collapse collapse"
+                            <div id="collapseCat{{ $category->id }}" class="accordion-collapse collapse   {{ $activeCategoryId == $category->id ? 'show' : '' }}"
                                 aria-labelledby="headingCat{{ $category->id }}" data-bs-parent="#accordionCategorias">
                                 <div class="accordion-body">
 
@@ -69,11 +74,10 @@
                                                         <span class="badge bg-secondary me-2">Inactiva</span>
                                                     @endif
 
-                                                    <button class="btn btn-sm btn-outline-primary me-1">
+                                                    <button class="btn btn-sm btn-outline-primary me-1"
+                                                        onclick="Livewire.dispatch('openModalPart', { id:{{ $part->id }} , category_id: {{ $category->id }} })">
                                                         <i class="fa fa-edit"></i>
                                                     </button>
-
-
 
                                                     <button class="btn btn-sm btn-outline-danger">
                                                         <i class="fa fa-trash"></i>

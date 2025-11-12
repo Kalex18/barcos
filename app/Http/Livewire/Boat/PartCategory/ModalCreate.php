@@ -37,7 +37,7 @@ class ModalCreate extends Component
 
         } else {
             $this->form['company_id'] = auth()->user()->company_id;
-            $this->form['boat_id'] = auth()->user()->boat_id;
+            $this->form['boat_id'] = $boat_id;
 
 
         }
@@ -57,6 +57,9 @@ class ModalCreate extends Component
         } else {
             partCategoryModel::create($form);
         }
+        $this->dispatch('getCategories');
+        $this->dispatch('close-ModalPartCategory');
+
 
     }
 }

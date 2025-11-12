@@ -143,15 +143,17 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('livewire.index');
-});
-
 
 
 
 Route::get('login', [loginController::class, 'index'])->name('login');
 Route::group(['middleware' => 'auth'], function () {
+
+
+    Route::get('/', function () {
+        return view('livewire.index');
+    });
+
     route::resource('users', userController::class);
     route::resource('companies', companyController::class);
     route::resource('menus', menuController::class);

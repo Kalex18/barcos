@@ -38,7 +38,7 @@
                         @livewire('boat.maintenace-record.index', ['boat_id' => $boat->id])
                     </div>
                     <div class="tab-pane active" id="tab2">
-                       
+
                         @livewire('boat.part.index', ['boat_id' => $boat->id])
                     </div>
                 </div>
@@ -64,8 +64,14 @@
             $('#ModalPartCategory').modal('show');
         });
 
-            window.addEventListener('open-ModalPart', function(event) {
+        window.addEventListener('close-ModalPartCategory', function(event) {
+            $('#ModalPartCategory').modal('hide');
+        });
+        window.addEventListener('open-ModalPart', function(event) {
             $('#ModalPart').modal('show');
+        });
+        window.addEventListener('close-ModalPart', function(event) {
+            $('#ModalPart').modal('hide');
         });
     </script>
 @endsection
