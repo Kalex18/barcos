@@ -7,6 +7,9 @@ export default defineConfig({
         laravel({
             input: [
                 // JS
+
+                'resources/assets/js/address-editable.js',
+
                 'resources/assets/js/address-editable.js',
                 'resources/assets/js/apexcharts.js',
                 'resources/assets/js/reply.js',

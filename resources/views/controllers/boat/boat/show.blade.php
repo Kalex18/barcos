@@ -35,7 +35,7 @@
             <div class="panel-body tabs-menu-body">
                 <div class="tab-content">
                     <div class="tab-pane  " id="tab1">
-                        @livewire('boat.maintenace-record.index', ['boat_id' => $boat->id])
+                        @livewire('boat.maintenance-record.index', ['boat_id' => $boat->id])
                     </div>
                     <div class="tab-pane active" id="tab2">
 
@@ -53,7 +53,7 @@
 @section('modal')
     @livewire('boat.part.modal-create')
     @livewire('boat.part-category.modal-create')
-    @livewire('boat.maintenace-record.modal-create')
+    @livewire('boat.maintenance-record.modal-create')
 
 @stop
 
