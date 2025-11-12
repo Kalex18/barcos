@@ -17,6 +17,7 @@ class ModalCreate extends Component
         'description' => null,
         'company_id' => null,
         'category_id' => null,
+        'extra_fields' => [],
         'status' => true,
 
     ];
@@ -53,7 +54,7 @@ class ModalCreate extends Component
         } else {
             partModel::create($form);
         }
-      $this->dispatch('getCategories', $form['category_id']);
+        $this->dispatch('getCategories', $form['category_id']);
         $this->dispatch('close-ModalPart');
 
     }

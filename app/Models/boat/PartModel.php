@@ -6,10 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class partModel extends Model
 {
-    protected $table='boat_part';
+    protected $table = 'boat_part';
 
-     protected $casts = [
+    protected $casts = [
         'extra_data' => 'json',
+        'extra_fields' => 'json'
 
     ];
     protected $guarded = [];

@@ -58,20 +58,5 @@
 @stop
 
 @section('scripts')
-
-    <script>
-        window.addEventListener('open-ModalPartCategory', function(event) {
-            $('#ModalPartCategory').modal('show');
-        });
-
-        window.addEventListener('close-ModalPartCategory', function(event) {
-            $('#ModalPartCategory').modal('hide');
-        });
-        window.addEventListener('open-ModalPart', function(event) {
-            $('#ModalPart').modal('show');
-        });
-        window.addEventListener('close-ModalPart', function(event) {
-            $('#ModalPart').modal('hide');
-        });
-    </script>
+    @vite(['resources/assets/js/boat/show.js'])
 @endsection

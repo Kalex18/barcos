@@ -7,8 +7,7 @@ export default defineConfig({
         laravel({
             input: [
                 // JS
-
-                'resources/assets/js/address-editable.js',
+                'resources/assets/js/boat/show.js',
 
                 'resources/assets/js/address-editable.js',
                 'resources/assets/js/apexcharts.js',
@@ -71,7 +70,7 @@ export default defineConfig({
                 // CSS
                 'resources/assets/css/animated.css',
                 'resources/js/app.js'
-       
+
             ],
             refresh: true, // HMR en Blade
         }),
