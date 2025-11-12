@@ -17,6 +17,7 @@ class ModalCreate extends Component
         'description' => null,
         'company_id' => null,
         'category_id' => null,
+        'boat_id' => null,
         'extra_fields' => [],
         'status' => true,
 
@@ -31,6 +32,7 @@ class ModalCreate extends Component
     {
         $this->reset('form');
         $this->resetValidation();
+        $this->form['boat_id'] = $this->boat_id;
 
         if ($id) {
 

@@ -1,8 +1,14 @@
+
 import { modalPartCreate } from "../boat/part/modal-create";
+import { modalMaintenanceCreate } from "../boat/maintenance-record/modal-create";
+
+
 
 
 document.addEventListener('alpine:init', () => {
     Alpine.data('modalPartCreate', modalPartCreate)
+    Alpine.data('modalMaintenanceCreate', modalMaintenanceCreate)
+
 })
 
 window.addEventListener('open-ModalPartCategory', function (event) {
@@ -15,10 +21,3 @@ window.addEventListener('close-ModalPartCategory', function (event) {
     $('#ModalPartCategory').modal('hide');
 });
 
-window.addEventListener('open-ModalMaintenance', function (event) {
-    $('#ModalMaintenance').modal('show');
-});
-
-window.addEventListener('close-ModalMaintenance', function (event) {
-    $('#ModalMaintenance').modal('hide');
-});

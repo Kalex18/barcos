@@ -14,4 +14,11 @@ class partModel extends Model
 
     ];
     protected $guarded = [];
+
+
+    public function category()
+    {
+        return $this->belongsTo(partCategoryModel::class, 'category_id');
+
+    }
 }

@@ -17,6 +17,7 @@
         "vite": "^7.1.12"
     },
     "dependencies": {
+        "@selectize/selectize": "^0.15.2",
         "browser-sync": "^2.27.9"
     }
 }

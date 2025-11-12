@@ -14,5 +14,12 @@ class maintenanceRecordModel extends Model
         'extra_data' => 'json',
 
     ];
+
+
+    public function part()
+    {
+        return $this->belongsTo(partModel::class, 'part_id');
+
+    }
     protected $guarded = [];
 }
