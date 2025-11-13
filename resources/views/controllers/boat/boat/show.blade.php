@@ -42,7 +42,7 @@
                     <ul class="nav panel-tabs">
                         <li><a href="#tab1" class=" me-1 text-default my-1 active" data-bs-toggle="tab">Mantenimientos
                             </a></li>
-                        <li><a href="#tab2" data-bs-toggle="tab" class="me-1 text-default my-1 ">Piezas</a>
+                        <li><a href="#tab2" data-bs-toggle="tab" class="me-1 text-default my-1 ">Maquinas</a>
                         </li>
                     </ul>
                 </div>

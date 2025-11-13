@@ -6,7 +6,7 @@
             <div class="card-header border-bottom d-flex justify-content-between align-items-center">
                 <button class="btn btn-primary"
                     onclick="Livewire.dispatch('openModalPartCategory', { boat_id: {{ $boat_id }} });">
-                    Nueva Categoría
+                    Nueva maquina
                 </button>
 
                 {{--    <div class="d-flex align-items-center gap-2">
