@@ -1,6 +1,7 @@
 <?php
 use App\Http\Controllers\boat\boatController;
 use App\Http\Controllers\companyController;
+use App\Http\Controllers\departamentController;
 use App\Http\Controllers\loginController;
 use App\Http\Controllers\menuController;
 use App\Http\Controllers\userController;
@@ -25,6 +26,8 @@ Route::group(['middleware' => 'auth'], function () {
     route::resource('menus', menuController::class);
 
     route::resource('boats', boatController::class);
+    route::resource('departaments', departamentController::class);
+
 });
 
 
