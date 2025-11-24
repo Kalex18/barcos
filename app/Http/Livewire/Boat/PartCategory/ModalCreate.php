@@ -3,6 +3,7 @@
 namespace App\Http\Livewire\Boat\PartCategory;
 
 use App\Models\boat\partCategoryModel;
+use App\Models\departamentModel;
 use Livewire\Component;
 
 class ModalCreate extends Component
@@ -10,15 +11,19 @@ class ModalCreate extends Component
 
 
     protected $listeners = ['openModalPartCategory'];
-    public $partCategory = null;
+    public $partCategory = null, $departaments = [];
     public $form = [
         'name' => null,
         'description' => null,
         'company_id' => null,
         'boat_id' => null,
         'status' => true,
+        'extra_fields' => [],
+        'departament_id'=>null,
+
 
     ];
+
     public function render()
     {
         return view('livewire.boat.part-category.modal-create');
@@ -30,9 +35,12 @@ class ModalCreate extends Component
     {
         $this->reset('form');
         $this->resetValidation();
+
+        $this->departaments = departamentModel::where('company_id', auth()->user()->company_id)->get()->toArray();
         if ($id) {
 
             $this->partCategory = partCategoryModel::find($id);
+
             $this->form = $this->partCategory->toArray();
 
         } else {

@@ -3,13 +3,14 @@
 namespace App\Http\Livewire\Boat\Part;
 
 use App\Models\boat\partCategoryModel;
+use App\Models\departamentModel;
 use Livewire\Component;
 
 class Index extends Component
 {
 
     protected $listeners = ['getCategories'];
-    public $categories = [];
+    public $categories = [], $departaments = [];
 
     public $boat_id = null, $activeCategoryId = null;
 
@@ -28,7 +29,7 @@ class Index extends Component
     public function getCategories($activeCategoryId = null)
     {
 
-
+        $this->departaments = departamentModel::where('company_id', auth()->user()->company->id)->get()->toArray();
         $this->categories = partCategoryModel::with('parts')->where('boat_id', $this->boat_id)->get();
         $this->activeCategoryId = $activeCategoryId;
     }

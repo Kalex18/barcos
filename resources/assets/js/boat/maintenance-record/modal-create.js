@@ -1,4 +1,3 @@
-import selectize from "@selectize/selectize";
 
 export function modalMaintenanceCreate() {
     var self = null;
@@ -66,7 +65,7 @@ export function modalMaintenanceCreate() {
             if (item.category) {
                 html += `
             <div style="color: #666;">
-                <strong>Categoría:</strong> ${item.category.name}
+                <strong>Máquina:</strong> ${item.category.name}
             </div>
         `;
             }
